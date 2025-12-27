@@ -1,0 +1,6 @@
+@AuthEx_HostAddress = http://localhost:5162
+
+GET {{AuthEx_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,9 @@
+<nav class="navbar">
+  <a routerLink="/welcome">Home</a>
+
+  <button *ngIf="hasRole('Admin')" routerLink="/admin-dashboard">Admin Panel</button>
+  <button *ngIf="hasRole('HR')" routerLink="/hr-portal">HR Management</button>
+
+  <button *ngIf="isLoggedIn" (click)="logout()">Logout</button>
+  <a *ngIf="!isLoggedIn" routerLink="/login">Login</a>
+</nav>
